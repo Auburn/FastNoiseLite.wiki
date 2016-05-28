@@ -18,3 +18,8 @@ Using FastNoise to create a 2D heightmap
             heightMap[x][y] = myNoise.GetNoise(x,y);
         }
     }
+
+## Documentation
+[Noise Settings](https://github.com/Auburns/FastNoise/wiki/Noise-Settings)
+
+[Noise Generation](https://github.com/Auburns/FastNoise/wiki/Noise-Generation)
