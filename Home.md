@@ -18,7 +18,3 @@ Using FastNoise to create a 2D heightmap
             heightMap[x][y] = myNoise.GetNoise(x,y);
         }
     }
-
-## Notes
-* All outputs are approximately bounded from -1.0 to 1.0, except for distance functions on cellular noise
-* All noise settings are initialised to sensible values so all noise types will function correctly without any setup
