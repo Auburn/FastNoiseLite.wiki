@@ -3,9 +3,7 @@ Copy FastNoise.h and FastNoise.cpp into your project
 
 `#include "FastNoise.h"`
 
-##
-***
- Getting Started
+## Getting Started
 Using FastNoise to create a 2D heightmap
 
     FastNoise myNoise; // Create a FastNoise object
