@@ -1,5 +1,4 @@
-# Noise Settings
-## General
+# General
 `int GetSeed()`
 
 Returns seed
@@ -40,7 +39,7 @@ Possible noise types:
 * CellularHQ
 * WhiteNoise
 
-## Fractal
+# Fractal
 
 `void SetFractalOctaves(unsigned int octaves)`
 
@@ -66,7 +65,7 @@ Possible fractal types:
 * Billow
 * RigidMulti
 
-## Cellular
+# Cellular
 
 `void SetCellularDistanceFunction(CellularDistanceFunction cellularDistanceFunction)`
 
