@@ -2,10 +2,10 @@
 
 Returns the noise type as set by SetNoiseType()
 
----
-The following functions ignore the noise type set and just return their corresponding type, all other settings are still used
+## Direct Functions
+The following functions ignore the noise type set and just return their corresponding type, all other settings are still used.
 
-GetWhiteNoiseInt() can only be used directly along with the 4D implementations of GetWhiteNoise() and GetSimplexNoise() since they are not accessible through GetNoise()
+GetWhiteNoiseInt() can only be used directly along with the 4D implementations of GetWhiteNoise() and GetSimplexNoise() since they are not accessible through GetNoise().
  
 `float GetValue(float x, float y{, float z})`
 
