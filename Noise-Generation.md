@@ -6,7 +6,9 @@ Returns the noise type as set by SetNoiseType()
 The following functions ignore the noise type set and just return their corresponding type, all other settings are still used.
 
 GetWhiteNoiseInt() can only be used directly along with the 4D implementations of GetWhiteNoise() and GetSimplexNoise() since they are not accessible through GetNoise().
- 
+
+PositionWarp{Fractal}() must also be used directly since it takes reference floats and changes them directly.
+
 `float GetValue(float x, float y{, float z})`
 
 `float GetValueFractal(float x, float y{, float z})`
@@ -21,11 +23,14 @@ GetWhiteNoiseInt() can only be used directly along with the 4D implementations o
 
 `float GetCellular(float x, float y{, float z})`
 
-`float GetCellularHQ(float x, float y{, float z})`
-
 `float GetWhiteNoise(float x, float y{, float z}{, float w})`
 
 `float GetWhiteNoiseInt(int x, int y{, int z}{, int w})`
+
+`void PositionWarp(float& x, float& y{, float& z})`
+
+`void PositionWarpFractal(float& x, float& y{, float& z})`
+
 ## Notes
 * All outputs are approximately bounded from -1.0 to 1.0, except for distance functions on cellular noise
 * All noise settings are initialised to sensible values so all noise types will function correctly without any setup
