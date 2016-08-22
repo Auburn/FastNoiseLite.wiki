@@ -6,6 +6,8 @@ Returns seed
 ---
 `void SetSeed(int seed)`
 
+Default: 1337
+
 Used in all noise generation
 
 ---
