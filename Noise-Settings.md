@@ -107,3 +107,9 @@ NoiseLookup requires another FastNoise object be set with SetCellularNoiseLookup
 Noise used to calculate a cell value if cellular return type is NoiseLookup
 
 The lookup value is acquired through GetNoise() so ensure you SetNoiseType() on the noise lookup, value, gradient or simplex is recommended
+
+# Position Warping
+
+`void SetPositionWarpAmp(float positionWarpAmp)`
+
+Sets the maximum warp distance from original location when using PositionWarp{Fractal}(...)
