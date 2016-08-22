@@ -11,20 +11,28 @@ Used in all noise generation
 ---
 `void SetFrequency(float frequency)`
 
+Default: 0.01
+
 Used in all noise generation except White Noise
 
 ---
 `void SetInterp(Interp interp)`
 
+Default: Quintic
+
+Changes the interpolation method used to smooth between noise values
+
 Used in Value and Gradient Noise
 
-Possible interpolation methods:
-* InterpLinear
-* InterpHermite
-* InterpQuintic
+Possible interpolation methods (lowest to highest quality):
+* Linear
+* Hermite
+* Quintic
 
 ---
 `void SetNoiseType(NoiseType noiseType)`
+
+Default: Simplex
 
 Sets the type of noise returned by GetNoise()
 
@@ -43,20 +51,28 @@ Possible noise types:
 
 `void SetFractalOctaves(unsigned int octaves)`
 
+Default: 3
+
 Used in all fractal noise generation
 
 ---
 `void SetFractalLacunarity(float lacunarity)`
+
+Default: 2.0
 
 Used in all fractal noise generation
 
 ---
 `void SetFractalGain(float gain)`
 
+Default: 0.5
+
 Used in all fractal noise generation
 
 ---
 `void SetFractalType(FractalType fractalType)`
+
+Default: FBM
 
 Used in all fractal noise generation
 
@@ -69,6 +85,8 @@ Possible fractal types:
 
 `void SetCellularDistanceFunction(CellularDistanceFunction cellularDistanceFunction)`
 
+Default: Euclidean
+
 The distance function used to calculate the cell for a given point
 
 Possible distance functions:
@@ -80,6 +98,8 @@ Possible distance functions:
 
 ---
 `void SetCellularReturnType(CellularReturnType cellularReturnType)`
+
+Default: Cell Value
 
 What value does the function return from its calculations
 
@@ -111,5 +131,7 @@ The lookup value is acquired through GetNoise() so ensure you SetNoiseType() on 
 # Position Warping
 
 `void SetPositionWarpAmp(float positionWarpAmp)`
+
+Default: 1.0
 
 Sets the maximum warp distance from original location when using PositionWarp{Fractal}(...)
