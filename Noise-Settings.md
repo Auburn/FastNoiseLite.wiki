@@ -46,7 +46,6 @@ Possible noise types:
 * Simplex
 * SimplexFractal
 * Cellular
-* CellularHQ
 * WhiteNoise
 
 # Fractal
@@ -108,18 +107,14 @@ What value does the function return from its calculations
 Possible return types:
 * CellValue
 * NoiseLookup
-* Distance2Center
-* Distance2CenterXValue
-* Distance2CenterSq
-* Distance2CenterSqXValue
-* Distance2Edge
-* Distance2EdgeXValue
-* Distance2EdgeSq
-* Distance2EdgeSqXValue
+* Distance
+* Distance2
+* Distance2Add
+* Distance2Sub
+* Distance2Mul
+* Distance2Div
 
-Distance2 functions return distance from given point to the center/edge of its cell, they are always positive and unbounded
-
-XValue means the output will be multiplied by the cell value
+Only CellValue is bounded between -1.0 and 1.0, all distance return types have a minimum of -1.0 and varying maximums
 
 NoiseLookup requires another FastNoise object be set with SetCellularNoiseLookup() to function
 
