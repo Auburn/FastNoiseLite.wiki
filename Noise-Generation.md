@@ -23,7 +23,7 @@ GradientPerturb{Fractal}() must also be used directly since it takes reference f
 
 `float GetCellular(float x, float y{, float z})`
 
-`float GetCubic(float x, float y{, float z}{, float w})`
+`float GetCubic(float x, float y{, float z})`
 
 `float GetCubicFractal(float x, float y{, float z})`
 
