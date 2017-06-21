@@ -139,7 +139,7 @@ Noise used to calculate a cell value if cellular return type is NoiseLookup
 The lookup value is acquired through `GetNoise()` so ensure you `SetNoiseType()` on the noise lookup, value, perlin or simplex is recommended
 
 ***
-`void SetCellularDistance2Indicies(int cellularDistanceIndex0, int cellularDistanceIndex1)`
+`void SetCellularDistance2Indices(int cellularDistanceIndex0, int cellularDistanceIndex1)`
 
 Default: 0, 1
 
