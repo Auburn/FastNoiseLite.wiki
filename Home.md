@@ -1,25 +1,9 @@
-# Usage
-Copy FastNoise.h and FastNoise.cpp into your project
+# Getting Started
 
-`#include "FastNoise.h"`
+It is recommended to test out the different noise types and noise settings using the FastNoise Lite GUI. Prebuilt binaries for the GUI can be found on the [releases page](https://github.com/Auburn/FastNoiseLite/releases/latest), the source can be found at [/PreviewApp](https://github.com/Auburn/FastNoiseLite/tree/master/PreviewApp).
 
-## Getting Started
-Using FastNoise to create a 2D heightmap
+![FastNoise Lite GUI](https://user-images.githubusercontent.com/1349548/93670916-b19b3a00-fa96-11ea-9990-e866bc3d719e.png)
 
-    FastNoise myNoise; // Create a FastNoise object
-    myNoise.SetNoiseType(FastNoise::SimplexFractal); // Set the desired noise type
+Per language getting started docs can be found in individual language folders, for example: [/CSharp/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/CSharp/README.md)
 
-    float heightMap[32][32]; // 2D heightmap to create terrain
-
-    for (int x = 0; x < 32; x++)
-    {
-        for (int y = 0; y < 32; y++)
-        {
-            heightMap[x][y] = myNoise.GetNoise(x,y);
-        }
-    }
-
-## Documentation
-[Noise Settings](https://github.com/Auburns/FastNoise/wiki/Noise-Settings)
-
-[Noise Generation](https://github.com/Auburns/FastNoise/wiki/Noise-Generation)
+# Noise Types
