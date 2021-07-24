@@ -6,4 +6,4 @@ It is recommended to test out the different noise types and noise settings using
 
 Per language getting started docs can be found in individual language folders, for example: [/CSharp/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/CSharp/README.md)
 
-# Noise Types
+### [Documentation](https://github.com/Auburn/FastNoiseLite/wiki/Documentation)
