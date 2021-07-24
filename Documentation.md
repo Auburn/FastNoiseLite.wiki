@@ -4,7 +4,7 @@
 
 ## float GetNoise(float x, float y, float z)
 
-These are the main noise generating functions in FastNoise Lite, they generates coherent noise at the given x, y{, z} position. `SetNoiseType` sets the noise algorithm used by these functions. 
+These are the main noise generating functions in FastNoise Lite, they generates coherent noise at the given x, y{, z} position. `SetNoiseType()` sets the noise algorithm used by these functions. 
 
 All noise outputs are bounded from -1.0 to 1.0. 
 
@@ -26,7 +26,7 @@ Affects how coarse the patterns in the noise output are
 
 Default: OpenSimplex2
 
-Sets the type of noise returned by GetNoise()
+Sets the type of noise returned by `GetNoise()`
 
 Possible noise types:
 
@@ -64,7 +64,7 @@ Possible fractal types:
 * DomainWarpProgressive
 * DomainWarpIndependent 
 
-Note: DomainWarp... types only affects DomainWarp(...)
+Note: `DomainWarp...` types only affects `DomainWarp()`
 
 ## void SetFractalOctaves(int octaves)
 
@@ -77,8 +77,6 @@ The amount of noise layers used to create the fractal
 Default: 2.0
 
 The frequency multiplier between each octave
-
-Used in all fractal noise generation
 
 ## void SetFractalGain(float gain)
 
@@ -95,6 +93,12 @@ Sets octave weighting for all none DomainWarp fratal types
 Higher weighting means higher octaves have less impact if lower octaves have a large impact
 
 Note: Keep between 0...1 to maintain -1...1 output bounding
+
+## void SetFractalPingPongStrength(float pingPongStrength)
+
+Default: 2.0
+
+Sets strength of the fractal ping pong type
 
 # Cellular
 ## void SetCellularDistanceFunction(CellularDistanceFunction cellularDistanceFunction)
@@ -142,18 +146,24 @@ Note: Setting this higher than 1 will cause artifacts
 
 Warps the position passed in with the x, y(, z) parameters
 
+Uses the same seed and frequency settings as `GetNoise()`
+
+Will also use fractal settings (excluding weighted) when fractal type is set to `DomainWarp...`
+
 Example usage:
 
 ```
-fnl.DomainWarp(ref x, ref y, ref z);
+fnlWarp.DomainWarp(ref x, ref y, ref z);
 noise = fnl.GetNoise(x, y, z);
 ```
+
+It is advised to use a separate FastNoise Lite instance for domain warp because many of the settings used to adjust domain warp also affect normal noise generation
 
 ## void SetDomainWarpType(DomainWarpType domainWarpType)
 
 Default: OpenSimplex2
 
-Sets the warp algorithm when using DomainWarp()
+Sets the warp algorithm when using `DomainWarp()`
 
 Possible types:
 
