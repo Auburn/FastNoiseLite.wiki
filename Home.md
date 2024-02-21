@@ -1,9 +1,18 @@
 # Getting Started
 
-It is recommended to test out the different noise types and noise settings using the FastNoise Lite GUI. Prebuilt binaries for the GUI can be found on the [releases page](https://github.com/Auburn/FastNoiseLite/releases/latest), the source can be found at [/PreviewApp](https://github.com/Auburn/FastNoiseLite/tree/master/PreviewApp).
+It is recommended to test out the noise types and noise settings using the FastNoise Lite Web App, this provides an easy way to test out different settings with a visual output. The source can be found at [/WebPreviewApp](https://github.com/Auburn/FastNoiseLite/tree/master/WebPreviewApp).
 
-![FastNoise Lite GUI](https://user-images.githubusercontent.com/1349548/93670916-b19b3a00-fa96-11ea-9990-e866bc3d719e.png)
+![Web Preview App](https://user-images.githubusercontent.com/1349548/275292148-242e95c7-94e7-4801-bc4a-d683a8822382.png)
 
-Per language getting started docs can be found in individual language folders, for example: [/CSharp/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/CSharp/README.md)
+Per language getting started docs can be found in individual language folders: 
+* [C/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/C)
+* [CSharp/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/CSharp)
+* [Cpp/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/Cpp)
+* [GLSL/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/GLSL)
+* [Go/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/Go)
+* [HLSL/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/HLSL)
+* [Java/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/Java)
+* [JavaScript/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/JavaScript)
+* [Rust/README.md](https://github.com/Auburn/FastNoiseLite/blob/master/Rust)
 
 ### [Documentation](https://github.com/Auburn/FastNoiseLite/wiki/Documentation)
